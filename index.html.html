@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Futuristic Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-color: #0a0a0a;
+            --card-bg: #161616;
+            --neon-green: #39ff14;
+            --text-gray: #b0b0b0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            scroll-behavior: smooth;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(0,0,0,0.9);
+            padding: 15px 0;
+            z-index: 1000;
+            border-bottom: 1px solid var(--neon-green);
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            gap: 20px;
+            margin: 0; padding: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: var(--neon-green); text-shadow: 0 0 10px var(--neon-green); }
+
+        /* Sections */
+        section { padding: 100px 10% 50px; border-bottom: 1px solid #222; }
+        h2 { color: var(--neon-green); text-transform: uppercase; letter-spacing: 3px; border-left: 5px solid var(--neon-green); padding-left: 15px; }
+
+        /* Social Icons */
+        .social-links { display: flex; gap: 20px; font-size: 24px; margin-top: 20px; }
+        .social-links a { color: white; transition: 0.3s; }
+        .social-links a:hover { color: var(--neon-green); transform: translateY(-5px); }
+
+        /* Grid Layouts */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; margin-top: 30px; }
+        .card { background: var(--card-bg); padding: 20px; border-radius: 10px; border: 1px solid #333; transition: 0.3s; }
+        .card:hover { border-color: var(--neon-green); box-shadow: 0 0 15px rgba(57, 255, 20, 0.2); }
+        
+        .gallery img, .video-container iframe { width: 100%; border-radius: 8px; border: 1px solid #444; }
+
+        /* Button */
+        .btn-buy {
+            display: inline-block;
+            background: transparent;
+            color: var(--neon-green);
+            border: 2px solid var(--neon-green);
+            padding: 10px 20px;
+            text-decoration: none;
+            margin-top: 10px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .btn-buy:hover { background: var(--neon-green); color: black; }
+
+        /* Contact Section */
+        .contact-box { background: var(--card-bg); padding: 30px; border-radius: 15px; border-left: 10px solid var(--neon-green); }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#profil">Profil</a></li>
+            <li><a href="#galery">Galeri</a></li>
+            <li><a href="#produk">Produk</a></li>
+            <li><a href="#video">Video</a></li>
+            <li><a href="#testimoni">Testimoni</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <h1>HELLO, I'M <span style="color: var(--neon-green);">YOUR NAME</span></h1>
+        <p>Futuristic Digital Enthusiast & Entrepreneur</p>
+        <div class="social-links">
+            <a href="https://instagram.com/username"><i class="fab fa-instagram"></i></a>
+            <a href="https://facebook.com/username"><i class="fab fa-facebook"></i></a>
+            <a href="https://youtube.com/channel"><i class="fab fa-youtube"></i></a>
+            <a href="https://linkedin.com/in/username"><i class="fab fa-linkedin"></i></a>
+            <a href="https://wa.me/62812345678"><i class="fab fa-whatsapp"></i></a>
+            <a href="mailto:email@gmail.com"><i class="fas fa-envelope"></i></a>
+        </div>
+    </section>
+
+    <section id="profil">
+        <h2>Profil Saya</h2>
+        <p>Saya adalah seorang profesional yang bergerak di bidang [Trader]. Saya fokus pada inovasi dan kepuasan pelanggan.</p>
+    </section>
+
+    <section id="galery">
+        <h2>Galeri Foto</h2>
+        <div class="grid gallery">
+            <img src="https://via.placeholder.com/300x200" alt="Foto 1">
+            <img src="https://via.placeholder.com/300x200" alt="Foto 2">
+            <img src="https://via.placeholder.com/300x200" alt="Foto 3">
+        </div>
+    </section>
+
+    <section id="produk">
+        <h2>Produk Unggulan</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Nama Produk 1</h3>
+                <p>Deskripsi singkat produk yang sangat keren dan berkualitas tinggi.</p>
+                <p>Harga: <b>Rp 150.000</b></p>
+                <a href="#" class="btn-buy">Beli Sekarang</a>
+            </div>
+            <div class="card">
+                <h3>Nama Produk 2</h3>
+                <p>Deskripsi singkat produk yang sangat keren dan berkualitas tinggi.</p>
+                <p>Harga: <b>Rp 250.000</b></p>
+                <a href="#" class="btn-buy">Beli Sekarang</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="video">
+        <h2>Video Terbaru</h2>
+        <div class="grid">
+            <div class="video-container">
+                <iframe height="200" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimoni">
+        <h2>Apa Kata Mereka?</h2>
+        <div class="grid">
+            <div class="card">
+                <p>"Produknya sangat futuristik dan pengiriman cepat! Sangat puas!"</p>
+                <small>- Budi Santoso</small>
+            </div>
+            <div class="card">
+                <p>"Desain websitenya gila banget kerennya, layanannya bintang 5."</p>
+                <small>- Siti Aminah</small>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak">
+        <h2>Hubungi Saya</h2>
+        <div class="contact-box">
+            <p>Tertarik bekerja sama atau membeli produk?</p>
+            <p><i class="fab fa-whatsapp" style="color: var(--neon-green);"></i> WhatsApp: +62 812-3456-7890</p>
+            <p><i class="fas fa-envelope" style="color: var(--neon-green);"></i> Email: admin@websitekamu.com</p>
+            <p>Alamat: Jakarta, Indonesia</p>
+        </div>
+    </section>
+
+    <footer style="text-align: center; padding: 20px; color: #555;">
+        &copy; 1992 Alief Indrasyahri Futuristic Portofolio.
+    </footer>
+
+</body>
+</html>
